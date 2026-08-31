@@ -47,7 +47,7 @@ jobs:
 
       - name: "Fix License Headers"
         continue-on-error: true
-        uses: apache/skywalking-eyes/header@v0.8.0
+        uses: apache/skywalking-eyes/header@v0.9.0
         with:
           mode: ${{ inputs.mode || 'fix' }}
 
